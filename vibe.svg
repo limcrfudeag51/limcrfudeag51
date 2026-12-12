@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 176" width="320" height="176" role="img" aria-label="pov: me vibecodim on a MelGeek O2 keyboard">
+  <defs>
+    <style>
+      .meme {
+        font-family: Impact, "Arial Black", Haettenschweiler, "Franklin Gothic Heavy", sans-serif;
+        font-size: 34px;
+        font-weight: 900;
+        fill: #ffffff;
+        stroke: #000000;
+        stroke-width: 5.5px;
+        paint-order: stroke fill;
+        stroke-linejoin: round;
+        letter-spacing: .8px;
+      }
+
+      .cap { fill: #f4f4f5; stroke: #d4d4d8; stroke-width: .9; }
+      .mod { fill: #e4e4e7; stroke: #cbd5e1; stroke-width: .9; }
+      .esc { fill: #f97316; stroke: #ea580c; stroke-width: .9; }
+      .ent { fill: #3b82f6; stroke: #2563eb; stroke-width: .9; }
+
+      .p1 { animation: press 1.2s ease-in-out 0.00s infinite; }
+      .p2 { animation: press 1.2s ease-in-out 0.14s infinite; }
+      .p3 { animation: press 1.2s ease-in-out 0.28s infinite; }
+      .p4 { animation: press 1.2s ease-in-out 0.42s infinite; }
+      .p5 { animation: press 1.2s ease-in-out 0.56s infinite; }
+      .p6 { animation: press 1.2s ease-in-out 0.70s infinite; }
+      .p7 { animation: press 1.2s ease-in-out 0.86s infinite; }
+      .p8 { animation: press 1.2s ease-in-out 1.02s infinite; }
+      .pe { animation: pressEnt 2.4s ease-in-out 1.12s infinite; }
+      @keyframes press {
+        0%, 100% { transform: translateY(0); filter: none; }
+        8%, 14% { transform: translateY(2px); filter: brightness(.88); }
+        22% { transform: translateY(0); filter: none; }
+      }
+      @keyframes pressEnt {
+        0%, 100% { transform: translateY(0); filter: none; }
+        6%, 12% { transform: translateY(2.2px); filter: brightness(1.18); }
+        18% { transform: translateY(0); filter: none; }
+      }
+      .glow { animation: glow 4s ease-in-out infinite; }
+      @keyframes glow { 0%, 100% { opacity: .35; } 50% { opacity: .75; } }
+      @media (prefers-reduced-motion: reduce) {
+        .p1,.p2,.p3,.p4,.p5,.p6,.p7,.p8,.pe,.glow { animation: none; }
+      }
+    </style>
+    <linearGradient id="o2shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dbe2ea"/>
+    </linearGradient>
+    <linearGradient id="o2rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+
+  <text class="meme" x="160" y="34" text-anchor="middle">pov: me vibecodim</text>
+
+  <!-- Tightly cropped MelGeek O2 75% Wireless Mechanical Keyboard -->
+  <g transform="translate(23, 52) scale(1.1)">
+    <rect class="glow" x="6" y="96" width="236" height="10" rx="5" fill="#c91432" opacity=".35"/>
+    <rect x="0" y="0" width="248" height="104" rx="14" fill="url(#o2shell)" stroke="url(#o2rim)" stroke-width="2.3"/>
+    <rect x="9" y="9" width="230" height="86" rx="8" fill="#cbd5e1"/>
+
+    <rect class="esc" x="12" y="12" width="14" height="11" rx="3"/>
+    <rect class="cap" x="28" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="43" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="58" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="73" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="88" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="103" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="118" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="133" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="148" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="163" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="178" y="12" width="13" height="11" rx="3"/>
+    <rect class="cap" x="193" y="12" width="13" height="11" rx="3"/>
+    <rect class="mod" x="208" y="12" width="28" height="11" rx="3"/>
+
+    <rect class="mod" x="12" y="25" width="14" height="12" rx="3"/>
+    <rect class="cap" x="28" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap p4" x="43" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="58" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="73" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="88" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="103" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="118" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="133" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="148" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="163" y="25" width="13" height="12" rx="3"/>
+    <rect class="cap" x="178" y="25" width="13" height="12" rx="3"/>
+    <rect class="mod" x="193" y="25" width="28" height="12" rx="3"/>
+    <rect class="mod" x="223" y="25" width="13" height="12" rx="3"/>
+
+    <rect class="mod" x="12" y="39" width="20" height="12" rx="3"/>
+    <rect class="cap" x="34" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap p1" x="49" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap p6" x="64" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap" x="79" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap p3" x="94" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap" x="109" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap p7" x="124" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap" x="139" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap p2" x="154" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap" x="169" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap" x="184" y="39" width="13" height="12" rx="3"/>
+    <rect class="cap" x="199" y="39" width="22" height="12" rx="3"/>
+    <rect class="mod" x="223" y="39" width="13" height="12" rx="3"/>
+
+    <rect class="mod" x="12" y="53" width="24" height="12" rx="3"/>
+    <rect class="cap p2" x="38" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap p5" x="53" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap" x="68" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap p1" x="83" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap" x="98" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap p4" x="113" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap p8" x="128" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap p3" x="143" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap" x="158" y="53" width="13" height="12" rx="3"/>
+    <rect class="cap" x="173" y="53" width="13" height="12" rx="3"/>
+    <rect class="ent pe" x="188" y="53" width="33" height="12" rx="3"/>
+    <rect class="mod" x="223" y="53" width="13" height="12" rx="3"/>
+
+    <rect class="mod" x="12" y="67" width="30" height="12" rx="3"/>
+    <rect class="cap" x="44" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap p7" x="59" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap" x="74" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap p6" x="89" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap" x="104" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap p5" x="119" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap" x="134" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap" x="149" y="67" width="13" height="12" rx="3"/>
+    <rect class="cap" x="164" y="67" width="13" height="12" rx="3"/>
+    <rect class="mod" x="179" y="67" width="26" height="12" rx="3"/>
+    <rect class="cap" x="208" y="67" width="13" height="12" rx="3"/>
+    <rect class="mod" x="223" y="67" width="13" height="12" rx="3"/>
+
+    <rect class="mod" x="12" y="81" width="16" height="11" rx="3"/>
+    <rect class="mod" x="30" y="81" width="16" height="11" rx="3"/>
+    <rect class="mod" x="48" y="81" width="19" height="11" rx="3"/>
+    <rect class="cap p8" x="69" y="81" width="84" height="11" rx="3"/>
+    <rect class="mod" x="155" y="81" width="17" height="11" rx="3"/>
+    <rect class="mod" x="174" y="81" width="16" height="11" rx="3"/>
+    <rect class="cap" x="193" y="81" width="13" height="11" rx="3"/>
+    <rect class="cap" x="208" y="81" width="13" height="11" rx="3"/>
+    <rect class="cap" x="223" y="81" width="13" height="11" rx="3"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+name: Sync Playtrail banner
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Fetch latest Playtrail social preview URL
+        run: |
+          python3 - <<'PY'
+          import re, urllib.request
+          html = urllib.request.urlopen("https://github.com/limcrfudeag51/playtrail", timeout=15).read().decode("utf-8", "ignore")
+          m = re.search(r'property="og:image" content="(https://(?:repository-images|opengraph)\.githubusercontent\.com/[^"]+)"', html)
+          if not m:
+              raise SystemExit("Could not find og:image URL")
+          url = m.group(1)
+          readme = open("README.md", encoding="utf-8").read()
+          block = f"<!-- playtrail-banner:start -->\n[![Playtrail: Your music, your server.]({url})](https://github.com/limcrfudeag51/playtrail)\n<!-- playtrail-banner:end -->"
+          updated = re.sub(r"<!-- playtrail-banner:start -->.*?<!-- playtrail-banner:end -->", block, readme, flags=re.S)
+          if updated != readme:
+              open("README.md", "w", encoding="utf-8").write(updated)
+          PY
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name "limcrfudeag51"
+            git config user.email "62712341+limcrfudeag51@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: sync Playtrail social banner"
+            git push
+          fi
