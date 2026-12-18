@@ -12,7 +12,7 @@ Music lover, self-hoster and unapologetic vibecoder. Care way too much about cle
 ## The first app I built
 
 <!-- playtrail-banner:start -->
-[![Playtrail: Your music, your server.](https://repository-images.githubusercontent.com/1489082033/9036cf6b-b3ad-4fcd-afe8-e693e880f184)](https://github.com/limcrfudeag51/playtrail)
+[![Playtrail: Your music, your server.](https://repository-images.githubusercontent.com/1489082033/5966a1d1-149c-436b-a1e9-e1d05ac67627)](https://github.com/limcrfudeag51/playtrail)
 <!-- playtrail-banner:end -->
 
 [![Playtrail](https://img.shields.io/badge/Playtrail-repo-1d1d1f?style=for-the-badge&logo=github)](https://github.com/limcrfudeag51/playtrail)
